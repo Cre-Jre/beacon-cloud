@@ -3,6 +3,8 @@ package com.luoyurui.webmaster.mapper;
 import com.luoyurui.webmaster.entity.SmsMenu;
 import com.luoyurui.webmaster.entity.SmsMenuExample;
 import java.util.List;
+import java.util.Map;
+
 import org.apache.ibatis.annotations.Param;
 
 public interface SmsMenuMapper {
@@ -27,4 +29,6 @@ public interface SmsMenuMapper {
     int updateByPrimaryKeySelective(SmsMenu row);
 
     int updateByPrimaryKey(SmsMenu row);
+
+    List<Map<String, Object>> findMenuByUserId(@Param("userId") Integer id);
 }

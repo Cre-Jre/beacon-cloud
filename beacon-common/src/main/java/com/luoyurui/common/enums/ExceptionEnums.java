@@ -23,8 +23,9 @@ public enum ExceptionEnums {
     SEARCH_UPDATE_ERROR(-20,"修改es文档失败"),
     KAPACHA_ERROR(-100, "验证码不正确"),
     AUTHEN_ERROR(-101, "用户名或密码错误"),
+    NOT_LOGIN(-102, "用户未登录"),
     UNKNOWN_ERROR(-999,"未知错误！"),
-    ;
+    USER_MENU_ERROR(-103, "查询用户菜单失败");
 
     private Integer code;
     private String msg;

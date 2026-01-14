@@ -3,6 +3,8 @@ package com.luoyurui.common.util;
 import com.luoyurui.common.enums.ExceptionEnums;
 import com.luoyurui.common.vo.ResultVO;
 
+import java.util.Map;
+
 /**
  * 封装resultVo工具
  */
@@ -15,6 +17,16 @@ public class R {
      */
     public static ResultVO ok() {
         return new ResultVO(0, "");
+    }
+
+    /**
+     * 成功 有数据
+     * @return
+     */
+    public static ResultVO ok(Object data) {
+        ResultVO vo =ok();
+        vo.setData(data);
+        return vo;
     }
 
     /**
